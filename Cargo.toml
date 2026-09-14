@@ -83,7 +83,7 @@ flate2 = { version = "1", default-features = false, features = ["rust_backend"] 
 
 weavatrix-graph = "0.6.3"
 weavatrix-parse = "0.3.3"
-weavatrix-scan = "0.4.6"
+weavatrix-scan = "0.5"
 weavatrix-semantic = "0.2.2"
 mcport = "0.5.0"
 blazingly-json = "0.1.0"
